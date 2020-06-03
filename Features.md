@@ -28,6 +28,7 @@ Running the command above (or choosing to manage a program from the GUI), will b
 * The ability to launch a shell inside of the directory of the program
 * The creation of upgrade scripts for programs. Upgrade scripts are scripts run when you tell tarstall to upgrade the install program. It will automatically run in the program's directory after updating the program through git (if it was installed through git), or it will just run the script if it wasn't installed with git.
 * The ability to upgrade an individual program.
+* The ability to assign a URL to a program to update the program from.
 
 `tarstall -q` or `tarstall --upgrade-programs` can be used to upgrade all installed programs that have the capability to be upgraded.
 
