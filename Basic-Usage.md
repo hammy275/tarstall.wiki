@@ -8,6 +8,8 @@ Ex. `tarstall -d ~/MyProgram/`
 
 `tarstall -g` or `tarstall --gitinstall`: Installs a remote git repository onto your system. Ex. `tarstall -g https://github.com/hammy3502/scrcpy-gui.git`
 
+`tarstall -s` or `tarstall --singleinstall`: Installs an executable program stored in a single file. Ex. `tarstall -s ~/my_program.AppImage`
+
 `tarstall -r` or `tarstall --remove`: Removes an installed program from your system.
 Ex. `tarstall -r archive`
 
