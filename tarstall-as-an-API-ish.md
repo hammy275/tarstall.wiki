@@ -1,7 +1,10 @@
 Ever since tarstall/hamstall 1.3 (The Great Restructuring), tarstall was split more consistently into different files, the breakdown of which can be found below:
+
 `tarstall_execs/tarstall`: The main tarstall executable. Handles nearly all of user interaction.
 `prog_manage.py`: Handles the majority of tarstall's operations.
+
 `config.py`: A helper for `prog_manage.py` (mainly), handling things such as file management, managing things in the database, and other configuration/file I/O functions.
+
 `generic.py`: A helper for tarstall's interaction with the end-user. Partially an extension of `tarstall_execs/tarstall` and partially a generic helper for user interaction. It mainly asks users questions and tracks installation progress of programs with progress().
 
 Writing a Frontend:
