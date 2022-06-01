@@ -4,19 +4,16 @@ tarstall's feature set can be broken down into three categories: program install
 
 ## Program Installations
 
-Programs can be installed from archives with `tarstall -i path/to/archive` or `tarstall --install path/to/archive`
-Programs can be installed from directories with `tarstall -d path/to/dir` or `tarstall --dirinstall path/to/dir`
-Programs can be installed from git repositories with `tarstall -g https://example.com/repo.git` or `tarstall --gitinstall https://example.com/repo.git`.
-Programs can be installed from singular, executable files with `tarstall --singleinstall path/to/single/file`  or `tarstall -s path/to/single/file`
+Programs can be installed with `tarstall -i path/to/archive`, `tarstall --install path/to/directory`, `tarstall install https://example.com/my_git_repo.git`, `https://example.com/my_archive.tar.gz`, or `tarstall -i path/to/executable.sh`
 
-Any program can be uninstalled with `tarstall -r program_name` or `tarstall --remove program_name`
+Any program can be uninstalled with `tarstall -r program_name`, `tarstall --remove program_name`, or `tarstall remove program_name`
 
-Programs can be listed with `tarstall -l` or `tarstall --list`
+Programs can be listed with `tarstall -l`, `tarstall --list`, or `tarstall list`
 
 ## Program Configuration
 
 Once a program is installed, it can be managed in many, many different ways.
-`tarstall -m program_name` or `tarstall --manage program_name` can be used to manage programs installed through tarstall.
+`tarstall -m program_name`, `tarstall --manage program_name`, or `tarstall manage program_name` can be used to manage programs installed through tarstall.
 
 ### Management Options
 Running the command above (or choosing to manage a program from the GUI), will bring you to a wizard to select how you would like to manage said program. As of v1.3.0, these options include:
@@ -31,17 +28,17 @@ Running the command above (or choosing to manage a program from the GUI), will b
 * The ability to upgrade an individual program.
 * The ability to assign a URL to a program to update the program from.
 
-`tarstall -q` or `tarstall --upgrade-programs` can be used to upgrade all installed programs that have the capability to be upgraded.
+`tarstall -q`, `tarstall --upgrade-programs`, or `tarstall upgrade-programs` can be used to upgrade all installed programs that have the capability to be upgraded.
 
 ## tarstall Configuration
 
-If tarstall crashes, `tarstall -k` or `tarstall --remove-lock` can be used to remove the lock tarstall places to make sure multiple instances don't run at the same time.
+If tarstall crashes, `tarstall -k`, `tarstall --remove-lock`, or `tarstall remove-lock` can be used to remove the lock tarstall places to make sure multiple instances don't run at the same time.
 
-If you would like to enable/disable verbose output, `tarstall -v` or `tarstall --verbose` can be used.
+If you would like to temporarily run tarstall verbosely, `tarstall -v`, `tarstall --verbose`, or `tarstall verbose` can be used.
 
-If you would like to update tarstall itself, `tarstall -u` or `tarstall --update` can be used.
+If you would like to update tarstall itself, `tarstall -u`, `tarstall --update`, or `tarstall update` can be used.
 
-`tarstall -c` or `tarstall --configure` can be used to open a wizard to configure tarstall.
+`tarstall -c`, `tarstall --configure`, or `tarstall configure` can be used to open a wizard to configure tarstall.
 
 ### Configuration options
 * Toggle tarstall's ability to automatically check for and perform upgrades when run
