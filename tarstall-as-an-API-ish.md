@@ -1,4 +1,4 @@
-Ever since tarstall/hamstall 1.3 (The Great Restructuring), tarstall was split more consistently into different files, the breakdown of which can be found below:
+As of tarstall 1.7, all of tarstall's files can be found in many spots:
 
 `tarstall_execs/tarstall`: The main tarstall executable. Handles nearly all of user interaction.
 
@@ -10,4 +10,4 @@ Ever since tarstall/hamstall 1.3 (The Great Restructuring), tarstall was split m
 
 Writing a Frontend:
 
-If, for some reason, you want to create a frontend for tarstall, tarstall is now built (as of 1.3, as mentioned above), to support that! Every function in tarstall has docstrings, allowing you to easily determine what a function does. When writing a frontend, you'll want to basically rewrite `tarstall_execs/tarstall` and `generic.py`. You'll want to mostly, if not entirely, make calls to `prog_manage.py`, calling functions such as pre_install(), pathify(), and more. Any database information can be grabbed from `config.py`. Put simply: `tarstall_execs/tarstall` and `generic.py` act as the frontend, while `prog_manage.py` and `config.py` act as the backend.
+If, for some reason, you want to create a frontend for tarstall, tarstall is now built (as of 1.3), to support that! Every function in tarstall has docstrings, allowing you to easily determine what a function does. When writing a frontend, you'll want to basically rewrite `tarstall_execs/tarstall` and `generic*.py` (except for `generic_manage.py`). You'll want to mostly, if not entirely, make calls to `prog_manage.py`, `tarstall_manage.py`, and `config.py`, calling functions such as install(), pathify(), and more. Any database information can be grabbed from `config.py`. Put simply: `tarstall_execs/tarstall` and `generic*.py` act as the frontend, while `*_manage.py` and `config.py` act as the backend.
