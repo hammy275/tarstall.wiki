@@ -4,7 +4,7 @@ tarstall's feature set can be broken down into three categories: program install
 
 ## Program Installations
 
-Programs can be installed with `tarstall -i path/to/archive`, `tarstall --install path/to/directory`, `tarstall install https://example.com/my_git_repo.git`, `https://example.com/my_archive.tar.gz`, or `tarstall -i path/to/executable.sh`
+Programs can be installed with `tarstall -i path/to/archive`, `tarstall --install path/to/directory`, `tarstall install https://example.com/my_git_repo.git`, `tarstall --install https://example.com/my_archive.tar.gz`, or `tarstall -i path/to/executable.sh`
 
 Any program can be uninstalled with `tarstall -r program_name`, `tarstall --remove program_name`, or `tarstall remove program_name`
 
